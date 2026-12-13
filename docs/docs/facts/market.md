@@ -1,3 +1,7 @@
+---
+description: 'The sign language services market: economic impact, perception, U.S. market segments, and consumer products, with estimates of market size in the U.S. and worldwide.'
+---
+
 # The Market
 
 :::info Summary
@@ -148,7 +152,7 @@ This results in an estimated **7,854** students attending residential or day sch
 
 [^osep]: U.S. Department of Education, Office of Special Education Programs (OSEP). 2023. [IDEA Section 618 Data Reports: State Level Data Files Part B Child Count](https://data.ed.gov/dataset/idea-section-618-state-level-data-files-part-b-child-count/resources).
 
-[^nad]: National Association of the Deaf. 2024. [Position Statement on Educating PreK-12 Deaf and Hard of Hearing Students](https://www.nad.org/position-statement-educating-prek-12-deaf-and-hard-of-hearing-students-during-the-covid-19-outbreak/).
+[^nad]: National Association of the Deaf. 2024. [Position Statement on Educating PreK-12 Deaf and Hard of Hearing Students](https://web.archive.org/web/20260314010342/https://www.nad.org/position-statement-educating-prek-12-deaf-and-hard-of-hearing-students-during-the-covid-19-outbreak/).
 
 #### Per-pupil Expenditures
 
@@ -168,13 +172,13 @@ underscoring that **six-figure per-student costs** are common in specialized dea
 
 [^csd]: California Department of Education. 2011. [CA Schools for the Deaf Budget](https://www.cde.ca.gov/sp/ss/ds/documents/deafbudget2011.pdf).
 
-[^msd]: Maryland General Assembly. 2025. [MSD Budget Analysis](https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2025-budget-docs-E10A04-Maryland-School-for-the-Deaf.pdf).
+[^msd]: Maryland General Assembly. 2025. [MSD Budget Analysis](https://mgaleg.maryland.gov/pubs/budgetfiscal/2025fy-budget-docs-operating-R99E-Maryland-School-for-the-Deaf.pdf).
 
-[^az]: Arizona JLBC Appropriations. 2022. [AZ Schools for the Deaf and Blind Budget](https://www.azjlbc.gov/22budget/asdb.pdf).
+[^az]: Arizona JLBC Appropriations. 2022. [AZ Schools for the Deaf and Blind Budget](https://www.azjlbc.gov/22AR/sdb.pdf).
 
 [^nc-budget]: North Carolina General Assembly. 2022. [State Budget Summary for Deaf Schools](https://www.ncleg.gov/FiscalResearch/Summary/2022Budget.pdf).
 
-[^ny]: New York State Education Department. 2023. [4201 Schools Tuition Rates](https://www.oms.nysed.gov/rsu/Rates/4201rates.html).
+[^ny]: New York State Education Department. 2023. [4201 Schools Tuition Rates](https://www.oms.nysed.gov/stac/4201/2324_tuition_charges.html).
 
 #### Transition services
 

@@ -1,3 +1,7 @@
+---
+description: 'How current video, image, and vision-language models from Google, OpenAI, Meta, and StabilityAI handle sign language translation, with generated examples.'
+---
+
 # State of the Art
 
 We are often asked to explain why we are specifically building sign language technology,
@@ -14,10 +18,10 @@ Therefore, this document aims to provide a high-level overview of the current st
 Sign language interpreter, green screen background, signing the American Sign Language sign for "House".
 :::
 
-| Video 1                                                            | Video 2                                                            |
-| ------------------------------------------------------------------ | ------------------------------------------------------------------ |
-| ![Veo2 Video 1 Generated using Prompt](examples/veo2/house-1.webp) | ![Veo2 Video 2 Generated using Prompt](examples/veo2/house-2.webp) |
-| ![Veo2 Video 1 Generated using Prompt](examples/veo2/house-3.webp) | ![Veo2 Video 2 Generated using Prompt](examples/veo2/house-4.webp) |
+| Video 1                                                                                                      | Video 2                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| <img src="./examples/veo2/house-1.webp" alt="Veo2 Video 1 Generated using Prompt" width="1280" height="720"> | <img src="./examples/veo2/house-2.webp" alt="Veo2 Video 2 Generated using Prompt" width="1280" height="720"> |
+| <img src="./examples/veo2/house-3.webp" alt="Veo2 Video 1 Generated using Prompt" width="1280" height="720"> | <img src="./examples/veo2/house-4.webp" alt="Veo2 Video 2 Generated using Prompt" width="1280" height="720"> |
 
 #### OpenAI: [Sora](https://sora.com) (2024/12/14)
 
@@ -32,9 +36,9 @@ Sign language interpreter, green screen background, signing the American Sign La
 - Quantity: 2
   :::
 
-| Video 1                                                            | Video 2                                                            |
-| ------------------------------------------------------------------ | ------------------------------------------------------------------ |
-| ![Sora Video 1 Generated using Prompt](examples/sora/house-1.webp) | ![Sora Video 2 Generated using Prompt](examples/sora/house-2.webp) |
+| Video 1                                                                                                     | Video 2                                                                                                     |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| <img src="./examples/sora/house-1.webp" alt="Sora Video 1 Generated using Prompt" width="480" height="480"> | <img src="./examples/sora/house-2.webp" alt="Sora Video 2 Generated using Prompt" width="480" height="480"> |
 
 These examples show that the model is not able to generate a valid representation of the sign for "House".
 
@@ -47,9 +51,9 @@ Sign language interpreter, green screen background, performing an American Sign 
 With your dominant hand open, touch your forehead and move your hand away, palm facing out.
 :::
 
-| Video 1                                                            | Video 2                                                            |
-| ------------------------------------------------------------------ | ------------------------------------------------------------------ |
-| ![Sora Video 1 Generated using Prompt](examples/sora/hello-1.webp) | ![Sora Video 2 Generated using Prompt](examples/sora/hello-2.webp) |
+| Video 1                                                                                                     | Video 2                                                                                                     |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| <img src="./examples/sora/hello-1.webp" alt="Sora Video 1 Generated using Prompt" width="480" height="480"> | <img src="./examples/sora/hello-2.webp" alt="Sora Video 2 Generated using Prompt" width="480" height="480"> |
 
 These results are more promising, as the model seems to follow the instructions. However, it seems like the instructions are under-specified,
 and that the resulting videos are not a valid representation of the sign for "Hello".
@@ -70,7 +74,7 @@ To trigger DALL-E 3, ChatGPT 4o generates a new prompt:
 A professional sign language interpreter signing the American Sign Language (ASL) sign for 'House' with clear and accurate hand positioning. The background is a plain green screen, suitable for chroma keying. The interpreter is dressed in neutral, professional attire, and the scene is well-lit to ensure clarity of the sign and facial expressions.
 :::
 
-![DALL-E 3 Image Generated using ChatGPT 4o Prompt](./examples/dall-e-3.webp)
+<img src="./examples/dall-e-3.webp" alt="DALL-E 3 Image Generated using ChatGPT 4o Prompt" width="1024" height="1024">
 
 The generated image is not a valid representation of the sign for "House".
 The hands are with the wrong hand shapes, and they are not in the correct positions.
@@ -81,7 +85,7 @@ The hands are with the wrong hand shapes, and they are not in the correct positi
 Sign language interpreter, green screen background, signing the American Sign Language sign for "House".
 :::
 
-![Stable Diffusion 3.5 Large Image Generated using Prompt](./examples/stable-diffusion-3-5.jpeg)
+<img src="./examples/stable-diffusion-3-5.jpeg" alt="Stable Diffusion 3.5 Large Image Generated using Prompt" width="1024" height="1024">
 
 The generated image is not a valid representation of the sign for "House".
 The hands are with the wrong hand shapes, and they are not in the correct positions.

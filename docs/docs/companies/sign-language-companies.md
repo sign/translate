@@ -1,3 +1,7 @@
+---
+description: 'A directory of companies building sign language technology, grouped by sector, with websites, incorporation details, and funding.'
+---
+
 <script setup>
 import { data as companies } from './companies.data';
 import CompaniesTable from './CompaniesTable.vue';

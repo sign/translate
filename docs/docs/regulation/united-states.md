@@ -1,3 +1,7 @@
+---
+description: 'Sign language obligations under the Americans with Disabilities Act (ADA): government and private business duties, auxiliary aids, enforcement, and key court decisions.'
+---
+
 # Sign Language Regulation in The United States
 
 The **Americans with Disabilities Act (ADA, 1990)** is a U.S. civil rights law prohibiting discrimination against individuals with disabilities in public services, employment, transportation, and digital access.[^ada-overview]
@@ -21,11 +25,11 @@ This includes providing sign language interpreters, captioning, and alternative 
 
 Additionally, federal agencies must follow the **Rehabilitation Act of 1973** to ensure equal access in public programs.[^rehabilitation-act]
 
-[^nad-education]: National Association of the Deaf. 2017. [State and Local Colleges and Universities](https://www.nad.org/resources/education/higher-education/state-and-local-colleges-and-universities/)
+[^nad-education]: National Association of the Deaf. 2017. [State and Local Colleges and Universities](https://web.archive.org/web/20251118020223/https://www.nad.org/resources/education/higher-education/state-and-local-colleges-and-universities/)
 
 [^ada-healthcare-brief]: U.S. Department of Justice. 2003. [ADA Business Brief: Communicating with People Who Are Deaf or Hard of Hearing in Hospital Settings](https://archive.ada.gov/hospcombr.htm)
 
-[^nad-courts]: National Association of the Deaf. 2008. [Communication Access in State and Local Courts](https://www.nad.org/resources/justice/courts/communication-access-in-state-and-local-courts/)
+[^nad-courts]: National Association of the Deaf. 2008. [Communication Access in State and Local Courts](https://web.archive.org/web/20260413220629/https://www.nad.org/resources/justice/courts/communication-access-in-state-and-local-courts/)
 
 [^ada-transport]: U.S. Department of Transportation. 2024. [ADA and Public Transit](https://www.transit.dot.gov/ada)
 
@@ -109,7 +113,7 @@ This decision strengthened disabled students' rights for full relief against dis
 Landmark decision where the U.S. District Court of Massachusetts ruled ADA applies to website-only businesses.[^nad-netflix][^dredf-netflix]
 Netflix was required to provide closed captions, ensuring equal digital access.
 
-[^nad-netflix]: National Association of the Deaf. 2012. [Landmark Precedent in NAD vs Netflix](https://www.nad.org/2012/06/19/landmark-precedent-in-nad-vs-netflix/)
+[^nad-netflix]: National Association of the Deaf. 2012. [Landmark Precedent in NAD vs Netflix](https://web.archive.org/web/20250614151415/https://www.nad.org/2012/06/19/landmark-precedent-in-nad-vs-netflix/)
 
 [^dredf-netflix]: Disability Rights Education & Defense Fund. 2012. [NAD v. Netflix](https://dredf.org/nad-v-netflix/)
 
@@ -117,7 +121,7 @@ Netflix was required to provide closed captions, ensuring equal digital access.
 
 EEOC sued UPS for not providing ASL interpreters to deaf employees. UPS agreed to policy changes and compensation, reinforcing employers' obligations under ADA to ensure effective communication.[^eeoc-ups][^eeoc-ups-brief]
 
-[^eeoc-ups]: U.S. Equal Employment Opportunity Commission. 2010. [EEOC v. UPS Supply Chain Solutions](https://casetext.com/case/us-eeoc-v-ups-supply-chain-solutions)
+[^eeoc-ups]: U.S. Equal Employment Opportunity Commission. 2010. [EEOC v. UPS Supply Chain Solutions](https://web.archive.org/web/20230519103303/https://casetext.com/case/us-eeoc-v-ups-supply-chain-solutions)
 
 [^eeoc-ups-brief]: U.S. Equal Employment Opportunity Commission. 2017. [Litigation Brief: EEOC v. UPS](https://www.eeoc.gov/sites/default/files/migrated_files/eeoc/litigation/briefs/ups4.html)
 
@@ -128,4 +132,4 @@ The Eleventh Circuit allowed ADA and Rehabilitation Act claims to proceed, confi
 
 [^silva-baptist-health]: U.S. Court of Appeals, Eleventh Circuit. 2017. [Silva v. Baptist Health South Florida, Inc.](https://law.justia.com/cases/federal/appellate-courts/ca11/16-10094/16-10094-2017-05-08.html)
 
-[^ada-southeast-silva]: ADA Southeast. 2017. [Silva v. Baptist Health South Florida](https://adasoutheast.org/legal/court/silva-v-baptist-health-south-florida/)
+[^ada-southeast-silva]: ADA Southeast. 2017. [Silva v. Baptist Health South Florida](https://web.archive.org/web/20240719124558/https://adasoutheast.org/legal/court/silva-v-baptist-health-south-florida/)

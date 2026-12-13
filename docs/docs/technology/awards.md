@@ -1,3 +1,7 @@
+---
+description: 'Awards, recognition, and independent reviews received by the technology behind Rylo Translate, including the EMNLP 2024 Outstanding Demo Paper Award.'
+---
+
 # Awards and Recognition
 
 In this page, we list the awards and recognition that the technology behind Rylo Translate has received in the last few years, alongside public independent reviews.
@@ -6,7 +10,7 @@ In this page, we list the awards and recognition that the technology behind Rylo
 
 - We received an `EMNLP Outstanding Demo Paper Award` for our demonstration of "Rylo Translate: Real-Time Multilingual Sign Language Translation Application"[^emnlp2024-award].
 
-[^emnlp2024-award]: Rylo Translate. 2024. [Twitter Post](https://x.com/signmt_/status/1857181686045540787).
+[^emnlp2024-award]: Rylo Translate. 2024. [Twitter Post](https://web.archive.org/web/20241225085251/https://x.com/signmt_/status/1857181686045540787).
 
 - Dr. Amit Moryossef (among others) received the `SwissNLP Award` for his "outstanding contribution to Sign Language Translation in Switzerland"[^swissnlp2024-award].
 

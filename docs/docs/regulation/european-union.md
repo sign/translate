@@ -1,3 +1,7 @@
+---
+description: 'The European Accessibility Act (EAA, Directive (EU) 2019/882): which products and services it covers, its accessibility requirements, and how member states enforce it.'
+---
+
 # Sign Language Regulation in The European Union
 
 The **European Accessibility Act (EAA, Directive (EU) 2019/882)** is an EU directive mandating accessibility in products and services to ensure equal access for individuals with disabilities.[^eaa-directive][^eu-accessibility-laws]
@@ -78,7 +82,7 @@ Higher standards (e.g., WCAG AAA) are strongly encouraged in specific contexts:
 - **Emergency Services (112 Calls)** – Support "Total Conversation" (video, text, voice). _(Annex I, Section V)_
 - **Public Transport Information** – Accessible ticketing and travel information. _(Annex I, Section IV, Lit. C & D)_
 
-[^en-301-549]: ETSI. [EN 301 549 V3 Harmonized Standard](https://www.etsi.org/human-factors-accessibility/en-301-549-v3-the-harmonized-european-standard-for-ict-accessibility)
+[^en-301-549]: ETSI. [EN 301 549 V3 Harmonized Standard](https://web.archive.org/web/20260324022546/https://www.etsi.org/human-factors-accessibility/en-301-549-v3-the-harmonized-european-standard-for-ict-accessibility)
 
 [^wcag-eaa-compliance]: WCAG.com. [EAA WCAG Compliance Overview](<https://www.wcag.com/compliance/european-accessibility-act/#:~:text=The%20European%20Accessibility%20Act%20(EAA)%20is%20a%20landmark%20European%20Union,requirements%20across%20EU%20Member%20States>)
 
