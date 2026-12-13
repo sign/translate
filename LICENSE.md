@@ -1,4 +1,4 @@
-# License for [`Rylo Translate`](https://rylo.com/sign/translate)
+# License for [`Rylo Translate`](https://rylo.com/sign/translate/)
 
 The license for `Rylo Translate` is divided into two tiers, based on the type of your legal entity.
 Individuals, non-profit organizations, and educational institutions are permitted to use `Rylo Translate` for sign language translation without charge,
