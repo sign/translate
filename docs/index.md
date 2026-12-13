@@ -1,4 +1,5 @@
 ---
+description: 'Rylo Translate documentation and blog: resources on sign languages, deaf culture, the sign language market, regulation, and the technology behind Rylo Translate.'
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
 

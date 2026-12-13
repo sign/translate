@@ -43,6 +43,18 @@
     padding-bottom: 16px;
   }
 
+  .page-title {
+    margin: 8px 0 16px;
+    padding: 0 16px;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.2;
+
+    @media #{breakpoints.$breakpoint-gt-md} {
+      padding: 0;
+    }
+  }
+
   app-drop-pose-file {
     flex: 0 0 auto;
   }

@@ -14,6 +14,8 @@ import {environment} from '../environments/environment';
 import {provideServiceWorker} from '@angular/service-worker';
 import {isSafari} from './core/constants';
 import {provideAnimations} from '@angular/platform-browser/animations';
+import {LocationStrategy} from '@angular/common';
+import {TrailingSlashLocationStrategy} from './core/services/location/trailing-slash-location.strategy';
 
 export const ngxsConfig: NgxsModuleOptions = {
   developmentMode: !environment.production,
@@ -34,6 +36,7 @@ export const appConfig: ApplicationConfig = {
 
     // Router
     provideRouter(routes),
+    {provide: LocationStrategy, useClass: TrailingSlashLocationStrategy},
     {provide: RouteReuseStrategy, useClass: IonicRouteStrategy},
 
     // Ionic theme

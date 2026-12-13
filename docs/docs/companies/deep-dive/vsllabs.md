@@ -1,3 +1,7 @@
+---
+description: "A summary of a podcast interview with VSL Labs' Tal Meged: the company's mission, translation technology, target markets, and industry challenges."
+---
+
 # VSLLabs
 
 February 17, 2025

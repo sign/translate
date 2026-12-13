@@ -1,4 +1,5 @@
 ---
+description: 'Global figures on hearing loss, deafness, sign language interpreters, and hearing sign language users, with sources.'
 outline: deep
 ---
 
@@ -26,7 +27,7 @@ The **World Health Organization (WHO)** estimates that globally, **1.5 billion p
 Of these, **430 million people** experience disabling hearing loss, requiring rehabilitation to improve quality of life.
 By 2050, this number is projected to grow to **700 million**.
 
-:::info Quote: Relevance ([learn more](../market#economic-impact))
+:::info Quote: Relevance ([learn more](./market#economic-impact))
 The WHO estimates that unaddressed hearing loss poses an annual global cost of US$ 980 billion.
 This figure includes health sector costs (excluding hearing devices), educational support, loss of productivity, and broader societal costs.
 :::
@@ -62,7 +63,6 @@ and according to a conglomeration of sources[^sheets], the number signers for th
 
 [^ecml]: European Centre for Modern Languages. 2024. [Facts about sign language](https://edl.ecml.at/Facts/FAQsonsignlanguage/tabid/2741/language/en-GB/Default.aspx).
 
-
 [^sheets]: Shester Gueuwou. 2023. [Sign Language Info](https://docs.google.com/spreadsheets/d/1O6frH52v4R9RbhWOA-FqRj2W3U-0yC2xC3qroxcq4kQ/edit?gid=1380277111#gid=1380277111)
 
 ### Sign Language Interpreters
@@ -84,7 +84,6 @@ We list the number of interpreters in various countries below. For all countries
 | Austria            |                       |                                                             | 8,000 – 10,000[^ddl][^eud-austria]         | 150[^eud-austria]                                                   | 5[^ddl]                                     |
 | Belgium            |                       |                                                             | 6,500[^eud-belgium] - 9,000[^ddl]          | 165[^eud-belgium]                                                   | (5-10 Flanders, 16-26 Wallonia)[^ddl]       |
 
-
 ## Hearing Sign Language Users
 
 Not all sign language users are deaf. A significant number of hearing individuals use sign languages fluently or regularly, contributing to higher user estimates in some sources.
@@ -98,16 +97,9 @@ These include:
 
 Sources such as Ethnologue[^derivation] report up to **24 million** native sign language users, a figure that may reflect both deaf and hearing signers, depending on the definition used. This broader inclusion helps explain why estimates vary between **12** and **25 million** sign language users worldwide. Understanding who is included in these figures is important when interpreting population data, especially for developing inclusive technologies and services.
 
-
 [^derivation]: Derivation. 2022. [International Day of Sign Languages 2022](https://derivation.co/international-day-of-sign-languages-2022/).
-[^coda]: Medical Life Sciences. 2025 [Children of Deaf Adults (CODA)](https://www.asha.org/public/hearing/Children-of-Deaf-Adults-CODA--Communication-Challenges/#:~:text=Children%20of%20deaf%20adults%20(CODA)%20refer%20to%20hearing%20children%20who,children
 
-
-
-
-
-
-
+[^coda]: Medical Life Sciences. 2025 [Children of Deaf Adults (CODA)](https://www.asha.org/public/hearing/Children-of-Deaf-Adults-CODA--Communication-Challenges/).
 
 [^eud-slovenia]: European Union of the Deaf. 2024. [Member Countries: Slovenia](https://www.eud.eu/member-countries/slovenia/).
 

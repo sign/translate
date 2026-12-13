@@ -1,3 +1,7 @@
+---
+description: 'Spoken language literacy among deaf people: historical context, root causes of the literacy gap, and statistics on education, health literacy, employment, and civic participation.'
+---
+
 # Spoken Language Literacy Among the Deaf
 
 :::warning
@@ -73,7 +77,7 @@ In low- and middle-income countries, literacy challenges are even more acute. Of
 
 [^gpe]: Global Partnership for Education. [Education and Disability](https://www.globalpartnership.org/)
 
-[^equalrights]: Equal Rights Trust. [Disability and Literacy](https://www.equalrightstrust.org)
+[^equalrights]: Equal Rights Trust. [Disability and Literacy](https://web.archive.org/web/20260723071139/https://www.equalrightstrust.org/)
 
 ### Root Causes of the Literacy Gap
 
@@ -83,7 +87,7 @@ Over **90% of deaf children** are born to hearing parents, most of whom are unfa
 During early development, if a child cannot fully access spoken language and is not introduced to sign language, they experience **linguistic deprivation**—a critical barrier to literacy[^nad-language].
 Without a solid first language, it becomes extremely difficult to learn to read or write any second language later on[^acr].
 
-[^nad-language]: National Association of the Deaf. [Language Deprivation and Its Implications](https://www.nad.org/implications-of-language-deprivation-for-young-deaf-deafblind-deafdisabled-and-hard-of-hearing-children)
+[^nad-language]: National Association of the Deaf. [Language Deprivation and Its Implications](https://web.archive.org/web/20260228003837/https://www.nad.org/implications-of-language-deprivation-for-young-deaf-deafblind-deafdisabled-and-hard-of-hearing-children/)
 
 [^acr]: All Children Reading. [Language Deprivation and Literacy](https://allchildrenreading.org)
 
@@ -134,7 +138,7 @@ While this figure is debated, it underscores the urgency for inclusive solutions
 General literacy among deaf individuals remains a global concern.
 The World Federation of the Deaf has identified low enrollment and poor literacy outcomes as major challenges in many countries, calling illiteracy among deaf people a “serious problem”[^equalrights].
 
-[^equalrights]: Equal Rights Trust. [Deafness, Literacy, and Education Inequality](https://www.equalrightstrust.org)
+[^equalrights]: Equal Rights Trust. [Deafness, Literacy, and Education Inequality](https://web.archive.org/web/20260723071139/https://www.equalrightstrust.org/)
 
 - A significant proportion of d/Deaf/hh students do not meet literacy standards comparable to their hearing peers.[^ehelvetica]
 - **40–50%** of d/Deaf/hh children are estimated to have additional disabilities, further complicating literacy development.[^ehelvetica]
@@ -199,7 +203,7 @@ Yet many deaf individuals are excluded from this information due to inaccessible
 
 As a result, deaf people remain underrepresented in civic and political life[^eud-political].
 
-[^nad-voting]: National Association of the Deaf. [Voter Information](https://www.nad.org/voter-information/)
+[^nad-voting]: National Association of the Deaf. [Voter Information](https://web.archive.org/web/20251118011351/https://www.nad.org/voter-information/)
 
 [^wfd-news]: World Federation of the Deaf. [How Does Your Country Ensure Access to News?](https://wfdeaf.org/news/3-important-key-points-how-do-your-country-make-sure-all-deaf-people-are-updated-on-the-latest-news/)
 

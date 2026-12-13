@@ -7,7 +7,7 @@
           {{ 'landing.' + page.key + '.title' | transloco }}
         </a>
       }
-      <a href="https://rylo.com/sign" target="_blank" class="nav-link">
+      <a href="https://rylo.com/sign" target="_blank" rel="noopener" class="nav-link">
         {{ 'landing.about.title' | transloco }}
       </a>
     </div>
@@ -16,6 +16,7 @@
 
 <ion-content [fullscreen]="true">
   <div class="container">
+    <h1 class="page-title">{{ 'translate.title' | transloco }}</h1>
     <app-drop-pose-file>
       <div id="translation-card">
         <div id="card-header">
@@ -42,9 +43,9 @@
       <span class="disclaimer-text">
         The latest Sign models are currently in research preview and are not available to the public. By using the sign
         Translate tool, you agree to our
-        <a routerLink="/legal/privacy" target="_blank" class="disclaimer-link">Privacy Policy</a>
+        <a routerLink="/legal/privacy" target="_blank" rel="noopener" class="disclaimer-link">Privacy Policy</a>
         and
-        <a routerLink="/legal/terms" target="_blank" class="disclaimer-link">Terms of Use</a>.
+        <a routerLink="/legal/terms" target="_blank" rel="noopener" class="disclaimer-link">Terms of Use</a>.
       </span>
     </div>
   </div>

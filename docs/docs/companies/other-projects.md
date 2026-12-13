@@ -1,3 +1,7 @@
+---
+description: 'Student-led and experimental sign language translation projects, such as SignAloud gloves, a Vision Pro translator, and SpellRing, and the usability challenges they face.'
+---
+
 # Other Projects
 
 There are numerous student-led and experimental projects in sign language translation that, while generating huge PR, face significant usability challenges in real-world applications.

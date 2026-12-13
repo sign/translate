@@ -4,11 +4,11 @@
     "deepDive": "../technology/introduction.html",
     "sector": "Translation",
     "country": "Israel / Switzerland",
-    "website": "https://rylo.com/sign/translate/about",
+    "website": "https://rylo.com/sign/translate/",
     "social": {
       "linkedIn": "https://www.linkedin.com/company/rylohq/",
       "github": "https://github.com/sign",
-      "twitter": "https://x.com/signmt_"
+      "twitter": "https://x.com/RyloHQ"
     },
     "funding": {
       "total": "Bootstrapped"
@@ -97,7 +97,7 @@
     "incorporation": "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx?number=5993626",
     "sector": "Translation",
     "country": "United States",
-    "website": "https://slait.ai/",
+    "website": "https://web.archive.org/web/20251014073934/https://slait.ai/",
     "social": {
       "linkedIn": "https://www.linkedin.com/company/slait/"
     },
@@ -167,10 +167,8 @@
     "name": "We Hear You, Inc",
     "sector": "Translation",
     "country": "United States",
-    "website": "https://wehearyouasl.com/asl-translator/",
-    "social": {
-      "linkedIn": "https://www.linkedin.com/company/we-hear-you-llc/"
-    },
+    "website": "https://web.archive.org/web/20240619020617/https://wehearyouasl.com/asl-translator/",
+    "social": {},
     "funding": {
       "total": "$130,000, pre-seed",
       "url": "https://www.crunchbase.com/organization/we-hear-you/company_overview/overview_timeline"
@@ -188,7 +186,7 @@
     "name": "SignAll Technologies",
     "sector": "Translation",
     "country": "United States",
-    "website": "https://signall.us/",
+    "website": "https://web.archive.org/web/20230601143335/https://www.signall.us/",
     "social": {
       "linkedIn": "https://www.linkedin.com/company/signall-technologies/"
     },
@@ -214,9 +212,7 @@
     "sector": "Translation",
     "country": "Brazil",
     "website": "https://www.handtalk.me/",
-    "social": {
-      "linkedIn": "https://www.linkedin.com/company/handtalksa/"
-    },
+    "social": {},
     "funding": {
       "total": "$770,000",
       "url": "https://www.crunchbase.com/search/funding_rounds/field/organizations/last_funding_type/hand-talk",
@@ -338,7 +334,6 @@
     "name": "Spokhand",
     "sector": "Translation",
     "country": "United States",
-    "website": "https://www.spokhand.io",
     "social": {
       "linkedIn": "https://www.linkedin.com/company/spokhand/about/"
     },
@@ -349,14 +344,14 @@
     "spokenToSigned": "✅",
     "signedToSpoken": "❌",
     "keyFeatures": "Customizable photorealistic signers",
-    "additionalInformation": "Focuses on bridging the gap between spoken and sign languages using advanced AI technology and virtual avatars for improved communication [source](https://www.spokhand.io).",
+    "additionalInformation": "Focuses on bridging the gap between spoken and sign languages using advanced AI technology and virtual avatars for improved communication.",
     "fullDescription": ""
   },
   {
     "name": "Ives / MotionSign",
     "sector": "Translation",
     "country": "France",
-    "website": "https://ives.fr/index.php/motionsign-2/",
+    "website": "https://web.archive.org/web/20260211042801/https://ives.fr/index.php/motionsign-2/",
     "social": {
       "linkedIn": "https://www.linkedin.com/company/iv-s---interactivity-video-and-systems/"
     },
@@ -378,9 +373,7 @@
     "sector": "Translation",
     "country": "France",
     "website": "https://keia.io",
-    "social": {
-      "linkedIn": "https://www.linkedin.com/company/keia-io/"
-    },
+    "social": {},
     "funding": null,
     "employees": null,
     "languages": ["French"],
@@ -389,16 +382,14 @@
     "signedToSpoken": "✅",
     "keyFeatures": "AI-powered translation, contextualized sign language",
     "additionalInformation": "Combines AI with expert human teams to provide contextualized sign language translations, ensuring accurate and accessible communication. Recognized for innovation and inclusivity efforts in France.",
-    "fullDescription": "Has deal with the French government for the next 4 years. <a href=\"https://handicap.gouv.fr/ouvrir-mes-droits-rendez-vous-avec-votre-mdph\" target=\"_blank\">Example</a> bottom right. Human corrected and edited."
+    "fullDescription": "Has deal with the French government for the next 4 years. <a href=\"https://handicap.gouv.fr/ouvrir-mes-droits-rendez-vous-avec-votre-mdph\" target=\"_blank\" rel=\"noopener\">Example</a> bottom right. Human corrected and edited."
   },
   {
     "name": "GoSign.AI",
     "sector": "Translation",
     "country": "United States",
     "website": "https://www.gosign.ai/",
-    "social": {
-      "linkedIn": "https://www.linkedin.com/company/gosign-ai/"
-    },
+    "social": {},
     "funding": null,
     "employees": null,
     "languages": ["Over 19 sign languages"],
@@ -505,9 +496,7 @@
     "sector": "Human Translation",
     "country": "United States",
     "website": "https://www.bondasl.com/",
-    "social": {
-      "linkedIn": "https://www.linkedin.com/company/bondasl/"
-    },
+    "social": {},
     "funding": {
       "total": "Undisclosed (small)",
       "url": "https://www.crunchbase.com/organization/bond-6eb2/company_financials"
@@ -561,7 +550,7 @@
     "name": "ASLized",
     "sector": "Education",
     "country": "United States",
-    "website": "http://aslized.org/",
+    "website": "https://web.archive.org/web/20260818210105/https://aslized.org/",
     "social": {
       "linkedIn": "https://www.linkedin.com/company/aslized/"
     },
@@ -600,7 +589,7 @@
     "name": "Marlee Signs",
     "sector": "Education",
     "country": "United States",
-    "website": "https://www.marleematlin.net/app/",
+    "website": "https://web.archive.org/web/20240217200345/https://www.marleematlin.net/app/",
     "social": {
       "linkedIn": "https://www.linkedin.com/in/marleematlin/"
     },
@@ -655,7 +644,7 @@
     "name": "Signer.AI",
     "sector": "Translation",
     "country": "India",
-    "website": "https://signer.ai/",
+    "website": "https://web.archive.org/web/20250330131804/https://signer.ai/",
     "social": {
       "linkedIn": null
     },
@@ -666,7 +655,7 @@
     "spokenToSigned": "✅",
     "signedToSpoken": "✅",
     "keyFeatures": "AI-powered real-time translation, digital sign language companion, 3D avatars",
-    "additionalInformation": "[Recognized by the Government of India and the United Nations; focuses on making communication accessible, engaging, and inclusive for the deaf community](https://signer.ai/) [source](https://signer.ai/)",
+    "additionalInformation": "[Recognized by the Government of India and the United Nations; focuses on making communication accessible, engaging, and inclusive for the deaf community](https://web.archive.org/web/20250330131804/https://signer.ai/) [source](https://web.archive.org/web/20250330131804/https://signer.ai/)",
     "fullDescription": ""
   },
   {
@@ -695,9 +684,7 @@
     "country": "United Kingdom",
     "incorporation": "https://find-and-update.company-information.service.gov.uk/company/10943637",
     "website": "https://www.insignlanguage.co.uk/",
-    "social": {
-      "linkedIn": "https://www.linkedin.com/company/insignlanguage-ltd/"
-    },
+    "social": {},
     "funding": null,
     "employees": null,
     "languages": ["British"],
@@ -729,9 +716,7 @@
     "sector": "Translation",
     "country": "United States",
     "website": "https://sign-ai.co/",
-    "social": {
-      "linkedIn": "https://www.linkedin.com/company/sign-ai-co/"
-    },
+    "social": {},
     "funding": null,
     "employees": null,
     "languages": ["American"],
@@ -745,7 +730,7 @@
     "name": "SignAvatar",
     "sector": "Translation",
     "country": "Serbia",
-    "website": "https://www.signavatar.org/",
+    "website": "https://web.archive.org/web/20260414162612/https://www.signavatar.org/",
     "social": {
       "linkedIn": "https://www.linkedin.com/company/signavatar/",
       "instagram": "https://www.instagram.com/signavatar.ai/",
@@ -990,10 +975,7 @@
     "name": "Signbridge AI",
     "sector": "Translation",
     "country": "Canada",
-    "website": "https://www.signbridgeai.com/",
-    "social": {
-      "linkedIn": "https://www.linkedin.com/company/signbridgeai"
-    },
+    "social": {},
     "funding": null,
     "employees": "7",
     "languages": ["American"],

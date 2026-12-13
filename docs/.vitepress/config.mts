@@ -3,6 +3,8 @@ import {withMermaid} from 'vitepress-plugin-mermaid';
 
 import {defineConfig} from 'vitepress';
 
+const siteUrl = 'https://rylo.com/sign/translate/docs/';
+
 export default withMermaid(
   defineConfig({
     title: 'Documentation',
@@ -10,9 +12,20 @@ export default withMermaid(
     // Must match base-path.json basePath + 'docs/' — the app is served under /sign/translate/.
     base: '/sign/translate/docs/',
     lastUpdated: true,
+    srcExclude: ['README.md'],
     sitemap: {
-      hostname: 'https://rylo.com/sign/translate/docs/',
+      hostname: siteUrl,
     },
+    transformHead: ({pageData}) => {
+      if (pageData.isNotFound) {
+        return;
+      }
+      const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '.html');
+      return [['link', {rel: 'canonical', href: siteUrl + path}]];
+    },
+    // VitePress marks external links rel="noreferrer" only; crawlers also expect noopener.
+    transformHtml: html =>
+      html.replaceAll('target="_blank" rel="noreferrer"', 'target="_blank" rel="noopener noreferrer"'),
     themeConfig: {
       search: {
         provider: 'local',
@@ -21,8 +34,8 @@ export default withMermaid(
         pattern: 'https://github.com/sign/translate/tree/master/docs/:path',
       },
       logo: {
-        light: '/logo-light.svg',
-        dark: '/logo-dark.svg',
+        light: {src: '/logo-light.svg', width: 164, height: 24},
+        dark: {src: '/logo-dark.svg', width: 164, height: 24},
         alt: 'Rylo Translate Logo',
       },
       nav: [
@@ -143,7 +156,7 @@ export default withMermaid(
 
       socialLinks: [
         {icon: 'github', link: 'https://github.com/sign/translate'},
-        {icon: 'x', link: 'https://x.com/signmt_'},
+        {icon: 'x', link: 'https://x.com/RyloHQ'},
         {icon: 'linkedin', link: 'https://www.linkedin.com/company/rylohq'},
       ],
     },

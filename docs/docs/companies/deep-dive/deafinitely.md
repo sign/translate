@@ -1,3 +1,7 @@
+---
+description: "An overview of Deafinitely's AI sign language accessibility products: customers, pilot projects, technology pipeline, challenges, and funding."
+---
+
 # **Deafinitely: AI-Driven Sign Language Accessibility**
 
 March 11, 2025

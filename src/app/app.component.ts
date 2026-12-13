@@ -10,6 +10,8 @@ import {getUrlParams} from './core/helpers/url';
 import {APPLE_APP_STORE_ID} from './core/constants';
 import * as CookieConsent from 'vanilla-cookieconsent';
 import {MediaMatcher} from '@angular/cdk/layout';
+import {DOCUMENT} from '@angular/common';
+import {basePath, canonicalOrigin} from '../../base-path.json';
 
 @Component({
   selector: 'app-root',
@@ -22,12 +24,14 @@ export class AppComponent implements AfterViewInit {
   private transloco = inject(TranslocoService);
   private router = inject(Router);
   private mediaMatcher = inject(MediaMatcher);
+  private document = inject(DOCUMENT);
 
   urlParams = getUrlParams();
 
   constructor() {
     this.listenLanguageChange();
     this.logRouterNavigation();
+    this.updateCanonicalUrl();
     this.checkURLEmbedding();
     this.updateToolbarColor();
     this.setScrollbarWidth();
@@ -191,6 +195,14 @@ export class AppComponent implements AfterViewInit {
         })
       )
       .subscribe();
+  }
+
+  updateCanonicalUrl() {
+    this.router.events.pipe(filter(event => event instanceof NavigationEnd)).subscribe((event: NavigationEnd) => {
+      const path = event.urlAfterRedirects.split(/[?#]/)[0].replace(/^\/+|\/+$/g, '');
+      const href = canonicalOrigin + basePath + (path ? `${path}/` : '');
+      this.document.head.querySelector('link[rel="canonical"]')?.setAttribute('href', href);
+    });
   }
 
   listenLanguageChange() {

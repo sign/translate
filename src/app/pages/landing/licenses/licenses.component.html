@@ -1,11 +1,11 @@
 <ng-template #nodeTemplate let-node>
   @if (node.repository) {
-    <a [href]="node.repository" target="_blank">{{ node.name }}</a>
+    <a [href]="node.repository" target="_blank" rel="noopener">{{ node.name }}</a>
   } @else {
     <span>{{ node.name }}</span>
   }
   @if (node.licenseUrl) {
-    <a [href]="node.licenseUrl" target="_blank">{{ node.licenses }}</a>
+    <a [href]="node.licenseUrl" target="_blank" rel="noopener">{{ node.licenses }}</a>
   } @else {
     <span>{{ node.licenses }}</span>
   }
