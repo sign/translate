@@ -6,12 +6,12 @@
       @if (detectedLanguage && detectedLanguage !== spokenLanguage) {
         <ion-icon name="sparkles" color="primary" />
         {{ t('translate-from') }}:
-        <a (click)="setDetectedLanguage()">{{ 'languages.' + detectedLanguage | transloco }}</a>
+        <button type="button" (click)="setDetectedLanguage()">{{ 'languages.' + detectedLanguage | transloco }}</button>
       }
       @if (normalizedText$ | async; as normalizedText) {
         <ion-icon name="sparkles" color="primary" />
         {{ t('did-you-mean') }}:
-        <a (click)="setText(normalizedText)">{{ normalizedText }}</a>
+        <button type="button" (click)="setText(normalizedText)">{{ normalizedText }}</button>
       }
     </div>
     <div class="actions-row">
