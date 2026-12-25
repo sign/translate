@@ -32,4 +32,14 @@ describe('DesktopTextareaComponent', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should display an outline when the text input is focused', () => {
+    const textarea: HTMLTextAreaElement = fixture.nativeElement.querySelector('textarea');
+    textarea.focus();
+
+    expect(document.activeElement).toBe(textarea);
+    const style = getComputedStyle(textarea);
+    expect(style.outlineStyle).not.toBe('none');
+    expect(parseFloat(style.outlineWidth)).toBeGreaterThan(0);
+  });
 });

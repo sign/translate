@@ -21,8 +21,22 @@
       padding: 0 4px;
     }
 
-    a {
+    button {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      color: var(--ion-color-primary-accessible-text);
+      font: inherit;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      text-align: start;
+      text-decoration: underline;
       cursor: pointer;
+
+      &:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+      }
     }
   }
 }
