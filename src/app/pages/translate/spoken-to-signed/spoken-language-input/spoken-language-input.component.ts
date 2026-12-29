@@ -3,6 +3,7 @@ import {FormControl, ReactiveFormsModule} from '@angular/forms';
 import {debounce, distinctUntilChanged, skipWhile, takeUntil, tap} from 'rxjs/operators';
 import {interval, Observable} from 'rxjs';
 import {
+  SetSignedLanguage,
   SetSpokenLanguage,
   SetSpokenLanguageText,
   SuggestAlternativeText,
@@ -50,6 +51,8 @@ export class SpokenLanguageInputComponent extends BaseComponent implements OnIni
   maxTextLength = 500;
   detectedLanguage!: string;
   spokenLanguage!: string;
+  signedLanguage!: string;
+  suggestedSignedLanguage: string | null = null;
 
   @Input() isMobile = false;
 
@@ -65,9 +68,11 @@ export class SpokenLanguageInputComponent extends BaseComponent implements OnIni
   ngOnInit() {
     this.translate$
       .pipe(
-        tap(({spokenLanguage, detectedLanguage}) => {
+        tap(({spokenLanguage, signedLanguage, detectedLanguage, suggestedSignedLanguage}) => {
           this.detectedLanguage = detectedLanguage;
           this.spokenLanguage = spokenLanguage ?? detectedLanguage;
+          this.signedLanguage = signedLanguage;
+          this.suggestedSignedLanguage = suggestedSignedLanguage ?? null;
         }),
         takeUntil(this.ngUnsubscribe)
       )
@@ -108,5 +113,19 @@ export class SpokenLanguageInputComponent extends BaseComponent implements OnIni
 
   setDetectedLanguage() {
     this.store.dispatch(new SetSpokenLanguage(this.detectedLanguage));
+  }
+
+  setSuggestedSignedLanguage() {
+    if (this.suggestedSignedLanguage) {
+      this.store.dispatch(new SetSignedLanguage(this.suggestedSignedLanguage));
+    }
+  }
+
+  setDetectedSpokenAndSignedLanguages() {
+    const actions: unknown[] = [new SetSpokenLanguage(this.detectedLanguage)];
+    if (this.suggestedSignedLanguage) {
+      actions.push(new SetSignedLanguage(this.suggestedSignedLanguage));
+    }
+    this.store.dispatch(actions);
   }
 }
