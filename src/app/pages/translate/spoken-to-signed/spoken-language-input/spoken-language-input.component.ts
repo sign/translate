@@ -120,12 +120,4 @@ export class SpokenLanguageInputComponent extends BaseComponent implements OnIni
       this.store.dispatch(new SetSignedLanguage(this.suggestedSignedLanguage));
     }
   }
-
-  setDetectedSpokenAndSignedLanguages() {
-    const actions: unknown[] = [new SetSpokenLanguage(this.detectedLanguage)];
-    if (this.suggestedSignedLanguage) {
-      actions.push(new SetSignedLanguage(this.suggestedSignedLanguage));
-    }
-    this.store.dispatch(actions);
-  }
 }

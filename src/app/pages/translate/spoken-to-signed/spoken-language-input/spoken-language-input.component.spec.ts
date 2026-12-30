@@ -57,7 +57,7 @@ describe('SpokenLanguageInputComponent', () => {
     expect(spy).toHaveBeenCalledTimes(2);
   }));
 
-  it('dispatches SetSignedLanguage or paired actions when accepting sign language suggestions (#247)', () => {
+  it('dispatches SetSignedLanguage and SetSpokenLanguage when accepting suggestions (#247)', () => {
     const spy = spyOn(store, 'dispatch');
     component.detectedLanguage = 'fr';
     component.suggestedSignedLanguage = 'fsl';
@@ -65,7 +65,7 @@ describe('SpokenLanguageInputComponent', () => {
     component.setSuggestedSignedLanguage();
     expect(spy).toHaveBeenCalledWith(new SetSignedLanguage('fsl'));
 
-    component.setDetectedSpokenAndSignedLanguages();
-    expect(spy).toHaveBeenCalledWith([new SetSpokenLanguage('fr'), new SetSignedLanguage('fsl')]);
+    component.setDetectedLanguage();
+    expect(spy).toHaveBeenCalledWith(new SetSpokenLanguage('fr'));
   });
 });

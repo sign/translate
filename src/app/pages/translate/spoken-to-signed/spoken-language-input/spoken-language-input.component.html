@@ -7,11 +7,8 @@
         <ion-icon name="sparkles" color="primary" />
         {{ t('translate-from') }}:
         <a (click)="setDetectedLanguage()">{{ 'languages.' + detectedLanguage | transloco }}</a>
-        @if (suggestedSignedLanguage && suggestedSignedLanguage !== signedLanguage) {
-          ·
-          <a (click)="setDetectedSpokenAndSignedLanguages()">{{ 'to' | transloco: {a: ('languages.' + detectedLanguage | transloco), b: ('signedLanguagesShort.' + suggestedSignedLanguage | transloco)} }}</a>
-        }
-      } @else if (suggestedSignedLanguage && suggestedSignedLanguage !== signedLanguage) {
+      }
+      @if (suggestedSignedLanguage && suggestedSignedLanguage !== signedLanguage) {
         <ion-icon name="sparkles" color="primary" />
         {{ t('translate-to') }}:
         <a (click)="setSuggestedSignedLanguage()">{{ 'signedLanguagesShort.' + suggestedSignedLanguage | transloco }}</a>
