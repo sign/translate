@@ -1,7 +1,7 @@
 import {ComponentFixture, fakeAsync, TestBed, tick} from '@angular/core/testing';
 
 import {SpokenLanguageInputComponent} from './spoken-language-input.component';
-import {SetSpokenLanguageText, SuggestAlternativeText} from '../../../../modules/translate/translate.actions';
+import {SetSignedLanguage, SetSpokenLanguage, SetSpokenLanguageText, SuggestAlternativeText} from '../../../../modules/translate/translate.actions';
 import {provideStore, Store} from '@ngxs/store';
 import {axe, toHaveNoViolations} from 'jasmine-axe';
 import {SettingsState} from '../../../../modules/settings/settings.state';
@@ -56,4 +56,16 @@ describe('SpokenLanguageInputComponent', () => {
     expect(spy).toHaveBeenCalledWith(new SuggestAlternativeText());
     expect(spy).toHaveBeenCalledTimes(2);
   }));
+
+  it('dispatches SetSignedLanguage and SetSpokenLanguage when accepting suggestions (#247)', () => {
+    const spy = spyOn(store, 'dispatch');
+    component.detectedLanguage = 'fr';
+    component.suggestedSignedLanguage = 'fsl';
+
+    component.setSuggestedSignedLanguage();
+    expect(spy).toHaveBeenCalledWith(new SetSignedLanguage('fsl'));
+
+    component.setDetectedLanguage();
+    expect(spy).toHaveBeenCalledWith(new SetSpokenLanguage('fr'));
+  });
 });

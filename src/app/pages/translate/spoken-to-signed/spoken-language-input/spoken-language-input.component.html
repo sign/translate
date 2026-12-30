@@ -8,6 +8,11 @@
         {{ t('translate-from') }}:
         <a (click)="setDetectedLanguage()">{{ 'languages.' + detectedLanguage | transloco }}</a>
       }
+      @if (suggestedSignedLanguage && suggestedSignedLanguage !== signedLanguage) {
+        <ion-icon name="sparkles" color="primary" />
+        {{ t('translate-to') }}:
+        <a (click)="setSuggestedSignedLanguage()">{{ 'signedLanguagesShort.' + suggestedSignedLanguage | transloco }}</a>
+      }
       @if (normalizedText$ | async; as normalizedText) {
         <ion-icon name="sparkles" color="primary" />
         {{ t('did-you-mean') }}:

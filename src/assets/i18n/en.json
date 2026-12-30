@@ -51,6 +51,7 @@
     },
     "suggestions": {
       "translate-from": "Translate from",
+      "translate-to": "Translate to",
       "did-you-mean": "Did you mean"
     }
   },

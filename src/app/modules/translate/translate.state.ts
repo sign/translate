@@ -31,6 +31,12 @@ import {StoreFramePose} from '../pose/pose.actions';
 import {PoseService} from '../pose/pose.service';
 import {getUrlParams} from '../../core/helpers/url';
 import {FrameCacheService} from '../../core/services/frame-cache.service';
+import {
+  resolveInitialLanguagePreferences,
+  saveSignedLanguagePreference,
+  saveSpokenLanguagePreference,
+  suggestSignedLanguageForSpoken,
+} from './language-preferences';
 
 export type InputMode = 'webcam' | 'upload' | 'text';
 
@@ -47,6 +53,7 @@ export interface TranslateStateModel {
   spokenLanguage: string;
   signedLanguage: string;
   detectedLanguage: string;
+  suggestedSignedLanguage?: string;
 
   spokenLanguageText: string;
   normalizedSpokenLanguageText?: string;
@@ -65,6 +72,7 @@ const initialState: TranslateStateModel = {
   spokenLanguage: 'en',
   signedLanguage: 'ase',
   detectedLanguage: null,
+  suggestedSignedLanguage: null,
 
   spokenLanguageText: '',
   normalizedSpokenLanguageText: null,
@@ -88,6 +96,7 @@ export class TranslateState implements NgxsOnInit {
   private poseService = inject(PoseService);
   private languageDetectionService = inject(LanguageDetectionService);
   private frameCache = inject(FrameCacheService);
+  private hasExplicitSignedLanguage = false;
 
   poseViewerSetting$!: Observable<PoseViewerSetting>;
   pose$!: Observable<EstimatedPose>;
@@ -109,17 +118,30 @@ export class TranslateState implements NgxsOnInit {
   initFromUrl({dispatch, patchState}: StateContext<TranslateStateModel>) {
     const urlParams = getUrlParams();
     const urlSignedLanguage = urlParams.get('sil');
-    if (urlSignedLanguage) {
-      patchState({signedLanguage: urlSignedLanguage});
-    }
     const urlSpokenLanguage = urlParams.get('spl');
-    if (urlSpokenLanguage) {
-      patchState({spokenLanguage: urlSpokenLanguage});
-    }
+    const resolved = resolveInitialLanguagePreferences({
+      urlSpokenLanguage,
+      urlSignedLanguage,
+      supportedSpokenLanguages: this.service.spokenLanguages,
+      supportedSignedLanguages: this.service.signedLanguages,
+    });
+    this.hasExplicitSignedLanguage = resolved.hasExplicitSignedPreference;
+    const matchedSigned = suggestSignedLanguageForSpoken(resolved.spokenLanguage, this.service.signedLanguages);
+    patchState({
+      spokenLanguage: resolved.spokenLanguage,
+      signedLanguage: resolved.signedLanguage,
+      suggestedSignedLanguage:
+        matchedSigned && matchedSigned !== resolved.signedLanguage ? matchedSigned : null,
+    });
     const urlTextParam = urlParams.get('text');
     if (urlTextParam) {
       dispatch(new SetSpokenLanguageText(urlTextParam));
     }
+  }
+
+  private computeSuggestedSignedLanguage(spokenOrDetected: string | null, currentSigned: string): string | null {
+    const candidate = suggestSignedLanguageForSpoken(spokenOrDetected, this.service.signedLanguages);
+    return candidate && candidate !== currentSigned ? candidate : null;
   }
 
   @Action(FlipTranslationDirection)
@@ -131,6 +153,7 @@ export class TranslateState implements NgxsOnInit {
       spokenLanguage: spokenLanguage ?? detectedLanguage,
       signedLanguage: signedLanguage ?? detectedLanguage,
       detectedLanguage: null,
+      suggestedSignedLanguage: null,
       signedLanguageVideo: null,
     });
 
@@ -164,15 +187,48 @@ export class TranslateState implements NgxsOnInit {
     }
   }
 
-  async detectLanguage(spokenLanguageText: string, patchState: StateContext<TranslateStateModel>['patchState']) {
+  async detectLanguage(
+    spokenLanguageText: string,
+    patchState: StateContext<TranslateStateModel>['patchState'],
+    getState?: StateContext<TranslateStateModel>['getState']
+  ) {
     if (spokenLanguageText.length === 0) {
-      patchState({detectedLanguage: null});
+      const current = getState?.();
+      patchState({
+        detectedLanguage: null,
+        suggestedSignedLanguage: current
+          ? this.computeSuggestedSignedLanguage(current.spokenLanguage, current.signedLanguage)
+          : null,
+      });
       return;
     }
 
     await this.languageDetectionService.init();
     const detectedLanguage = await this.languageDetectionService.detectSpokenLanguage(spokenLanguageText);
-    patchState({detectedLanguage});
+    if (!getState) {
+      patchState({detectedLanguage});
+      return;
+    }
+
+    const {spokenLanguage, signedLanguage} = getState();
+    if (!spokenLanguage && detectedLanguage) {
+      const matched = suggestSignedLanguageForSpoken(detectedLanguage, this.service.signedLanguages);
+      if (matched && !this.hasExplicitSignedLanguage && matched !== signedLanguage) {
+        patchState({detectedLanguage, signedLanguage: matched, suggestedSignedLanguage: null});
+        return;
+      }
+      patchState({
+        detectedLanguage,
+        suggestedSignedLanguage: matched && matched !== signedLanguage ? matched : null,
+      });
+      return;
+    }
+
+    const basisSpoken = spokenLanguage ?? detectedLanguage;
+    patchState({
+      detectedLanguage,
+      suggestedSignedLanguage: this.computeSuggestedSignedLanguage(basisSpoken, signedLanguage),
+    });
   }
 
   @Action(SetSpokenLanguage)
@@ -180,12 +236,17 @@ export class TranslateState implements NgxsOnInit {
     {patchState, getState, dispatch}: StateContext<TranslateStateModel>,
     {language}: SetSpokenLanguage
   ): Promise<void> {
-    patchState({spokenLanguage: language});
+    saveSpokenLanguagePreference(language);
+    const {signedLanguage} = getState();
+    patchState({
+      spokenLanguage: language,
+      suggestedSignedLanguage: language ? this.computeSuggestedSignedLanguage(language, signedLanguage) : null,
+    });
 
     // Load and apply language detection if selected
     if (!language) {
       const {spokenLanguageText} = getState();
-      await this.detectLanguage(spokenLanguageText, patchState);
+      await this.detectLanguage(spokenLanguageText, patchState, getState);
     }
 
     dispatch([ChangeTranslation, SuggestAlternativeText]);
@@ -193,10 +254,17 @@ export class TranslateState implements NgxsOnInit {
 
   @Action(SetSignedLanguage)
   async setSignedLanguage(
-    {patchState, dispatch}: StateContext<TranslateStateModel>,
+    {patchState, getState, dispatch}: StateContext<TranslateStateModel>,
     {language}: SetSignedLanguage
   ): Promise<void> {
-    patchState({signedLanguage: language});
+    this.hasExplicitSignedLanguage = true;
+    saveSignedLanguagePreference(language);
+    const {spokenLanguage, detectedLanguage} = getState();
+    const basisSpoken = spokenLanguage ?? detectedLanguage;
+    patchState({
+      signedLanguage: language,
+      suggestedSignedLanguage: this.computeSuggestedSignedLanguage(basisSpoken, language),
+    });
     dispatch(ChangeTranslation);
   }
 
@@ -214,7 +282,7 @@ export class TranslateState implements NgxsOnInit {
       return;
     }
 
-    const detectLanguage = this.detectLanguage(trimmedText, patchState);
+    const detectLanguage = this.detectLanguage(trimmedText, patchState, getState);
 
     // Wait for language detection if language is not selected
     if (!spokenLanguage) {
@@ -369,7 +437,7 @@ export class TranslateState implements NgxsOnInit {
   static buildShareUrl(state: TranslateStateModel): string {
     const params = new URLSearchParams({
       text: state.spokenLanguageText,
-      spl: state.spokenLanguage,
+      spl: state.spokenLanguage ?? state.detectedLanguage ?? '',
       sil: state.signedLanguage,
     });
     return new URL(`watch?${params.toString()}`, document.baseURI).toString();

@@ -59,7 +59,7 @@ export class LanguageSelectorComponent extends BaseComponent implements OnInit, 
   }
 
   ngOnInit(): void {
-    if (!this.language) {
+    if (!this.language && !this.hasLanguageDetection) {
       this.selectLanguage(this.languages[0]);
     }
 
@@ -120,7 +120,7 @@ export class LanguageSelectorComponent extends BaseComponent implements OnInit, 
   }
 
   setLangCountries() {
-    const key = this.translationKey === 'languages' ? 'language' : 'signed';
+    const key = this.translationKey === 'languages' ? 'spoken' : 'signed';
     for (const lang of this.languages) {
       const match = IANASignedLanguages.find(l => l[key] === lang);
       this.langCountries[lang] = match?.country ?? 'xx';
