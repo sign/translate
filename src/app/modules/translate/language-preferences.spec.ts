@@ -59,6 +59,9 @@ describe('language-preferences (#248 & #247)', () => {
     expect(parseLocaleTag('zh-Hant-HK')).toEqual({language: 'zh', region: 'hk'});
     expect(parseLocaleTag('es-419')).toEqual({language: 'es', region: null});
     expect(parseLocaleTag('fil-PH')).toEqual({language: 'tl', region: 'ph'});
+    expect(parseLocaleTag('nb-NO')).toEqual({language: 'no', region: 'no'});
+    expect(parseLocaleTag('nn-NO')).toEqual({language: 'no', region: 'no'});
+    expect(parseLocaleTag('mo-MD')).toEqual({language: 'ro', region: 'md'});
   });
 
   it('suggests regional sign languages when browser locale carries a matching country subtag', () => {

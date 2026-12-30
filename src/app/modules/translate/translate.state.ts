@@ -224,7 +224,7 @@ export class TranslateState implements NgxsOnInit {
       return;
     }
 
-    const basisSpoken = detectedLanguage || spokenLanguage;
+    const basisSpoken = spokenLanguage ?? detectedLanguage;
     patchState({
       detectedLanguage,
       suggestedSignedLanguage: this.computeSuggestedSignedLanguage(basisSpoken, signedLanguage),

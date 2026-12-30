@@ -18,6 +18,10 @@ const LANGUAGE_ALIASES: Readonly<Record<string, string>> = {
   iw: 'he',
   in: 'id',
   ji: 'yi',
+  jw: 'jv',
+  mo: 'ro',
+  nb: 'no',
+  nn: 'no',
 };
 
 export interface ParsedLocale {
